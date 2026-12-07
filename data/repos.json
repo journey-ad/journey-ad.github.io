@@ -6,7 +6,7 @@
     "homepage": null,
     "html_url": "https://github.com/journey-ad/M5CardputerZero-CardShot",
     "language": "Rust",
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "topics": [],
     "created_at": "2026-11-25T05:09:04Z",
     "has_pages": false
@@ -49,7 +49,7 @@
     "homepage": "",
     "html_url": "https://github.com/journey-ad/M5CardputerZero-CardBili",
     "language": "Rust",
-    "stargazers_count": 4,
+    "stargazers_count": 5,
     "topics": [
       "bilibili",
       "cardputer",
@@ -494,7 +494,7 @@
     "homepage": "https://www.modelscope.cn/studios/journey0ad/CosyVoice2-Ex",
     "html_url": "https://github.com/journey-ad/CosyVoice2-Ex",
     "language": "Python",
-    "stargazers_count": 196,
+    "stargazers_count": 197,
     "topics": [
       "cosyvoice",
       "tts"
@@ -858,7 +858,7 @@
     "homepage": "https://count.getloli.com",
     "html_url": "https://github.com/journey-ad/Moe-Counter",
     "language": "TypeScript",
-    "stargazers_count": 3198,
+    "stargazers_count": 3201,
     "topics": [
       "badge",
       "counter",
