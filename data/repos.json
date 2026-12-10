@@ -1,5 +1,17 @@
 [
   {
+    "id": 1490144685,
+    "name": "StackChan-XiaoZhi",
+    "description": null,
+    "homepage": null,
+    "html_url": "https://github.com/journey-ad/StackChan-XiaoZhi",
+    "language": null,
+    "stargazers_count": 0,
+    "topics": [],
+    "created_at": "2026-12-09T16:16:46Z",
+    "has_pages": false
+  },
+  {
     "id": 1488380849,
     "name": "uu_privacy_hook",
     "description": "macOS 版 UU 远程桌面被控端「隐私屏保」去 Logo 纯黑工具",
@@ -870,7 +882,7 @@
     "homepage": "https://count.getloli.com",
     "html_url": "https://github.com/journey-ad/Moe-Counter",
     "language": "TypeScript",
-    "stargazers_count": 3203,
+    "stargazers_count": 3205,
     "topics": [
       "badge",
       "counter",
